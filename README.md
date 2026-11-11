@@ -4,41 +4,16 @@
 
 `AgentLive` is a browser automation and live web research workspace with a dedicated Python backend and a modern Next.js frontend.
 
-## Brand direction
+Give AgentLive a research task in plain English and an AI agent drives a real Chromium browser to complete it — searching, clicking, reading pages and handling CAPTCHAs — while you watch every step live. When it's done, export the findings as a PDF or Markdown report.
 
-Final product name: `AgentLive`
+## ✨ Features
 
-The current product feel is:
-
-- dark, operator-style AI workspace
-- split-screen research cockpit
-- live browser view with URL bar and activity timeline
-- cyan and blue neon accents on a deep navy background
-- modern, premium, technical, trustworthy
-
-This makes the app feel less like a simple chatbot and more like an AI operations console for real-time web research.
-
-Brand logo direction:
-
-- faceted geometric `A` mark
-- blue, cyan, and violet glass-like gradients
-- subtle browser-control dots under the mark
-- premium dark background
-- sleek, modern, technical SaaS identity
-
-## Image generation prompt
-
-Use this prompt to generate a hero image, social preview, or app marketing artwork based on the current UI:
-
-> Create a polished product hero image for a futuristic AI web research application. The interface should feel like a premium dark-mode operator dashboard. Show a widescreen desktop UI with a left panel for "Research Chat", a large central-right live browser preview, and a lower-right activity timeline showing step-by-step agent actions. The top header should include a modern product title, a subtle version badge, and a live status indicator. The browser panel should show a clean tab bar, URL field, and a live webpage preview. The chat panel should contain elegant rounded prompt cards and a message input. The bottom activity section should show structured AI actions, timestamps, status indicators, and subtle icons. Use a deep navy and charcoal background with cyan, teal, and soft blue highlights, glassy panels, subtle gradients, soft glows, crisp typography, and refined shadows. The composition should look like a real SaaS product screenshot mixed with high-end concept art. Emphasize clarity, premium UI detail, real-time automation, and autonomous browsing intelligence. Keep the scene minimal, cinematic, and professional. No people. No clutter. No low-quality text. No cartoon style. 16:9 aspect ratio, ultra-detailed, sharp, modern product design, startup landing page quality.
-
-Suggested negative prompt:
-
-> blurry text, distorted UI, crowded layout, too many floating windows, cartoon, anime, low contrast, messy composition, poor alignment, low-resolution icons, random browser chrome, extra hands, humans, unrealistic reflections, noisy neon overload, cheap cyberpunk aesthetic
-
-If you want a logo-style image instead of a full interface scene, use this variation:
-
-> Design a premium logo mark and brand card for `AgentLive`, an AI browser automation and live research platform. Use a faceted geometric capital `A` as the hero symbol, inspired by crystalline glass panels. Blend electric blue, cyan, teal, and a subtle violet accent across the triangular facets. Place a compact row of browser-style control dots beneath the mark to hint at a live browser console. Use a dark, cinematic background with soft gradients, realistic reflections, precise edges, and a polished SaaS brand feel. The result should look modern, sharp, intelligent, premium, and ready for an app icon, landing page hero, and GitHub branding.
+- **Live browser view** — the agent's Playwright browser is streamed to the UI in real time over WebSockets
+- **Tool-calling agent** — LangChain agent powered by OpenAI models with 11 browser tools: Google search, navigate, click, fill inputs, read and deep-read pages, list links and take screenshots
+- **Activity timeline** — every agent action is logged step by step
+- **Vision-based CAPTCHA handling** — reCAPTCHA challenges solved with a vision model
+- **Report export** — save research results as PDF or Markdown
+- **Two ways to run** — Next.js web workspace or a CLI
 
 ## What the backend uses
 
